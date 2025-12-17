@@ -1,38 +1,166 @@
-.App {
+/* =========================
+   Global Reset
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', 'Poppins', sans-serif;
+}
+
+/* =========================
+   Color Variables
+========================= */
+:root {
+  --bg-dark: #0B1020;
+  --bg-card: #0F1733;
+  --primary: #5B6CFF;
+  --accent: #00E5FF;
+  --text-main: #FFFFFF;
+  --text-muted: #AAB0C5;
+}
+
+/* =========================
+   Body
+========================= */
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+}
+
+/* =========================
+   Page Wrapper
+========================= */
+.page {
+  min-height: 100vh;
+  padding: 80px 120px;
+}
+
+/* =========================
+   Headings
+========================= */
+h1 {
+  font-size: 64px;
+  font-weight: 800;
+}
+
+h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* =========================
+   Text
+========================= */
+p {
+  font-size: 18px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* =========================
+   Buttons
+========================= */
+.primary-btn {
+  background: var(--primary);
+  color: white;
+  padding: 14px 36px;
+  border-radius: 999px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: #4958ff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(91, 108, 255, 0.4);
+}
+
+/* =========================
+   Input Field
+========================= */
+.input-box {
+  width: 100%;
+  max-width: 600px;
+  padding: 14px 18px;
+  background: var(--bg-card);
+  border: 1.5px solid var(--primary);
+  border-radius: 10px;
+  color: var(--text-main);
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+.input-box::placeholder {
+  color: var(--text-muted);
+}
+
+/* =========================
+   Cards
+========================= */
+.card {
+  background: var(--bg-card);
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* =========================
+   Workflow Diagram
+========================= */
+.agent-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  margin-top: 60px;
+}
+
+.agent {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: var(--bg-card);
+  border: 1.5px solid var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.master-agent {
+  width: 130px;
+  height: 130px;
+  background: var(--primary);
+  box-shadow: 0 0 40px rgba(91, 108, 255, 0.6);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* =========================
+   Iframe (Streamlit Demo)
+========================= */
+.demo-frame {
+  width: 100%;
+  height: 800px;
+  border-radius: 16px;
+  border: 1.5px solid var(--primary);
+  margin-top: 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* =========================
+   Footer
+========================= */
+footer {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-muted);
+  font-size: 14px;
 }
